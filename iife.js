@@ -13,6 +13,7 @@
 //global scope me kuch kuch
 
 ((name) => {
+    qqqq
     console.log(`DB connected two`, name);
 
 })('Aaryan') //ye error dega, qki usko nhi pta ki context end kha krna hai toh ; lagega
